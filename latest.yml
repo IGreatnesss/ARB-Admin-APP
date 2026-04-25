@@ -1,0 +1,8 @@
+version: 1.0.8
+files:
+  - url: arb-admin-1.0.8-setup.exe
+    sha512: tU6aWpnpgi47+OkL7ZCKGHwHtxVcdyGJiFdl9Mu/DyBLnBsa4/T/fuydXmtA5xDuko0SdiWW3Yp15sDQgpHJLg==
+    size: 93009637
+path: arb-admin-1.0.8-setup.exe
+sha512: tU6aWpnpgi47+OkL7ZCKGHwHtxVcdyGJiFdl9Mu/DyBLnBsa4/T/fuydXmtA5xDuko0SdiWW3Yp15sDQgpHJLg==
+releaseDate: '2026-04-25T22:49:40.572Z'
